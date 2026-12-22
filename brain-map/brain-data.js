@@ -193,7 +193,7 @@ const KIT_BRAIN_DATA = {
       type: "agent",
       name: "css-architect",
       category: "core-frontend",
-      description: "CSS puro avançado, Material Design 3, microinterações, glassmorphism e temas fluidos."
+      description: "CSS moderno (MDN 2026 Baseline), @layer/@scope, oklch/light-dark, animações em compositor e M3 opcional."
     },
     {
       id: "agent-mobile-developer",
@@ -266,11 +266,11 @@ const KIT_BRAIN_DATA = {
       description: "Roteirização audiovisual com teleprompter de baixa carga cognitiva e tabela de edição em 2 colunas."
     },
     {
-      id: "agent-motion-video-engineer",
+      id: "agent-hyperframes-director",
       type: "agent",
-      name: "motion-video-engineer",
+      name: "hyperframes-director",
       category: "core-growth",
-      description: "Edição programática de vídeo e motion graphics em 5 camadas com HyperFrames e Remotion."
+      description: "Vídeos 100% faceless (animações, explicativos, apresentações) em 9:16, 16:9 e 1:1 com HyperFrames oficial e áudio Google AI Studio."
     },
     {
       id: "agent-social-media-designer",
@@ -413,7 +413,7 @@ const KIT_BRAIN_DATA = {
     { id: "wf-copy", type: "workflow", name: "/copy", agent: "agent-copywriter-ux", description: "Textos persuasivos de venda para landing pages e microcopy de interface." },
     { id: "wf-post", type: "workflow", name: "/post", agent: "agent-social-media-designer", description: "Geração de posts e carrosséis para redes sociais com roteiro visual." },
     { id: "wf-script", type: "workflow", name: "/script", agent: "agent-video-script-architect", description: "Roteirização audiovisual para teleprompter e tabela de edição em 2 colunas." },
-    { id: "wf-reel", type: "workflow", name: "/reel", agent: "agent-motion-video-engineer", description: "Edição programática e renderização de Reels verticais em 5 camadas com HyperFrames e motor de primitivas parametrizáveis." },
+    { id: "wf-video", type: "workflow", name: "/video", agent: "agent-hyperframes-director", description: "Criação e validação de vídeos 100% faceless (HyperFrames oficial) com áudio por cena via Google AI Studio e legendas sincronizadas." },
     { id: "wf-refactor", type: "workflow", name: "/refactor", agent: "agent-code-archaeologist", description: "Refatoração estrutural de código e eliminação de débito técnico." },
     { id: "wf-debug", type: "workflow", name: "/debug", agent: "agent-debugger", description: "Investigação metódica em 4 fases para identificação de causa-raiz." },
     { id: "wf-test", type: "workflow", name: "/test", agent: "agent-test-engineer", description: "Criação e execução de suítes de teste automatizadas (AAA/TDD)." },
@@ -427,7 +427,7 @@ const KIT_BRAIN_DATA = {
   ],
 
   // Gerador dinâmico de conexões (Links)
-  getLinks: function() {
+  getLinks: function () {
     const links = [];
 
     // Conectar fases SDD sequencialmente
@@ -468,8 +468,8 @@ const KIT_BRAIN_DATA = {
       ["agent-marketing-analyst", "agent-meta-ads-specialist"],
       ["agent-marketing-analyst", "agent-google-analytics-specialist"],
       ["agent-video-script-architect", "agent-copywriter-ux"],
-      ["agent-video-script-architect", "agent-motion-video-engineer"],
-      ["agent-motion-video-engineer", "agent-css-architect"],
+      ["agent-video-script-architect", "agent-hyperframes-director"],
+      ["agent-hyperframes-director", "agent-css-architect"],
       ["agent-social-media-designer", "agent-copywriter-ux"],
       ["agent-test-engineer", "agent-qa-automation-engineer"],
       ["agent-debugger", "agent-code-archaeologist"],
@@ -492,7 +492,7 @@ const KIT_BRAIN_DATA = {
   },
 
   // Helper para adicionar novos nós facilmente no futuro
-  addNode: function(nodeData) {
+  addNode: function (nodeData) {
     if (!nodeData.id || !nodeData.type || !nodeData.name) {
       console.error("Dados de nó inválidos. Campos obrigatórios: id, type, name");
       return false;
@@ -502,7 +502,7 @@ const KIT_BRAIN_DATA = {
   },
 
   // Estatísticas calculadas dinamicamente
-  getStats: function() {
+  getStats: function () {
     const stats = { agent: 0, workflow: 0, skill: 62, category: 0, sdd: 0 };
     this.nodes.forEach(n => {
       if (stats[n.type] !== undefined) stats[n.type]++;

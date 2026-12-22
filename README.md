@@ -95,7 +95,7 @@ anankeos/
 ├── 🎨 Engenharia Frontend & UI/UX     --> @frontend-specialist, @css-architect, @mobile-developer
 ├── ⚙️ Backend, Integrações & MCP      --> @backend-specialist, @integration-engineer, @api-designer, @database-architect
 ├── 📊 Dados, BI & Análise             --> @data-analyst, @document-analyst, @data-viz-architect
-├── 🚀 Marketing, Conteúdo & Mídia     --> @copywriter-ux, @social-media-designer, @video-script-architect, @motion-video-engineer, @email-marketing-specialist, @blog-content-specialist, @marketing-analyst
+├── 🚀 Marketing, Conteúdo & Mídia     --> @copywriter-ux, @social-media-designer, @video-script-architect, @hyperframes-director, @email-marketing-specialist, @blog-content-specialist, @marketing-analyst
 ├── 🛡️ Segurança & Infraestrutura      --> @security-auditor, @penetration-tester, @devops-engineer, @performance-optimizer
 ├── 🧪 Qualidade, Testes & Diagnóstico  --> @test-engineer, @qa-automation-engineer, @debugger, @code-archaeologist
 └── 💼 Estratégia de Negócio & Produto --> @business-strategist, @product-manager, @product-owner
@@ -113,7 +113,7 @@ Comandos rápidos para acionar os pipelines mestres do Ananke OS:
 | `/orchestrate <briefing>` | `@orchestrator` | Diagnostica, fatia e coordena múltiplos especialistas em paralelo |
 | `/connect <serviço>` | `@integration-engineer` | Conecta APIs externas e servidores MCP com resiliência e testes |
 | `/script <briefing>` | `@video-script-architect` | Roteiriza vídeos para teleprompter e tabela de edição em 2 colunas |
-| `/reel <arquivo>` | `@motion-video-engineer` | Edição programática de vídeo em 5 camadas (HyperFrames), motion GSAP e ponte Google Flow |
+| `/video <briefing>` | `@hyperframes-director` | Vídeos 100% faceless (9:16, 16:9, 1:1) com HyperFrames oficial, áudio Google AI Studio e legendas |
 | `/post <briefing>` | `@social-media-designer` | Gera carrosséis e posts com identidade visual guiada |
 | `/blog <notebook>` | `@blog-content-specialist` | Artigos de blog e Thought Leadership ancorados no Google NotebookLM |
 | `/email <briefing>` | `@email-marketing-specialist` | Campanhas de e-mail, cold outreach B2B, newsletters tabulares e leads |
@@ -133,8 +133,8 @@ Comandos rápidos para acionar os pipelines mestres do Ananke OS:
 
 | Módulo / Inovação | Especialista Líder | Destaques Técnicos |
 | :--- | :--- | :--- |
-| **🎬 HyperFrames Parametric Motion Engine** | `@motion-video-engineer` | Edição vertical (1080×1920) em 5 camadas (Take, Legenda Cinética, Rosto em Card, Gráficos a cada 2-3s e Sound Design). Curvas físicas GSAP (`back.out(1.7)`), safe zones e design tokens adaptáveis (`video-tokens.css`). |
-| **🌐 Google Flow Bridge** | `@motion-video-engineer` | Ponte autônoma via Playwright (`google_flow_bridge.py`) conectada a `flow.google.com`. Sessão única persistente em `~/.ananke/google_flow_profile/` usando créditos Pro para gerar e baixar B-rolls de IA (Veo/Imagen). |
+| **🎬 HyperFrames Faceless Video System** | `@hyperframes-director` | Vídeos 100% *motion graphics / faceless* (animações, explicativos e apresentações) em `9:16`, `16:9` e `1:1`, calibrados com `heygen-com/hyperframes`, ponte `brand-guidelines.md` → `frame.md` e `npx hyperframes check` obrigatório. |
+| **🎙️ Google AI Studio Audio Pipeline** | `@hyperframes-director` | Script `audio_pipeline.py` com TTS por cena (`GEMINI_API_KEY`), cache por hash, medição real via `ffprobe`, legendas SRT/JSON sincronizadas e gancho opcional para BGM/SFX via API ou arquivos locais. |
 | **💡 NotebookLM Thought Leadership** | `@blog-content-specialist` | Artigos analíticos e liderança técnica rigorosamente ancorados em cadernos do Google NotebookLM via MCP. Co-construção dialética em 4 blocos e trava *Zero AI Fluff*. |
 | **✉️ E-mail Marketing & Outbound Leads** | `@email-marketing-specialist` | Cadências de Cold Email B2B anti-spam, conformidade DNS (SPF, DKIM, DMARC), templates tabulares testados para Outlook desktop/Gmail e raspagem ética de contatos corporativos em CSV. |
 | **🧠 3D Brain Map Expansion** | `@orchestrator` | Constelação neural WebGL atualizada com 38 Agentes, 62 Skills e 24 Workflows interligados em tempo real. |

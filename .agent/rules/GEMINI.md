@@ -43,7 +43,7 @@ trigger: always_on
 | **Orquestração Multidomínio** | `orchestrator` | `parallel-agents`, `behavioral-modes` |
 | **Descoberta & Planejamento** | `project-planner` | `brainstorming`, `plan-writing`, `architecture` |
 | **Web UI & Frontend Moderno** | `frontend-specialist` | `frontend-design`, `nextjs-react-expert`, `tailwind-patterns` |
-| **CSS Avançado, M3 & Glassmorphism** | `css-architect` | `premium-css-patterns`, `frontend-design` |
+| **CSS Moderno (MDN 2026) & Design Systems** | `css-architect` | `premium-css-patterns`, `frontend-design` |
 | **Mobile Nativo / Cross-Platform** | `mobile-developer` | `mobile-design` *(🔴 Proibido usar frontend-specialist para mobile)* |
 | **Backend, APIs & Lógica de Servidor** | `backend-specialist` | `api-patterns`, `database-design`, `nodejs-best-practices` |
 | **Integração de APIs & Servidores MCP** | `integration-engineer` | `api-integration-patterns`, `mcp-builder` |
@@ -53,7 +53,7 @@ trigger: always_on
 | **Copywriting Persuasivo & Microcopy UX** | `copywriter-ux` | `copywriting-frameworks`, `ux-writing` |
 | **Arte Social & Carrosséis** | `social-media-designer`| `social-content-design`, `copywriting-frameworks` |
 | **Roteiros de Vídeo (Reels & YouTube)**| `video-script-architect` | `video-scriptwriting-frameworks`, `copywriting-frameworks` |
-| **Edição de Vídeo & Motion Programático**| `motion-video-engineer` | `programmatic-video-editing`, `video-scriptwriting-frameworks`, `premium-css-patterns` |
+| **Vídeos Faceless & Motion (HyperFrames)**| `hyperframes-director` | `ananke-hyperframes-pipeline`, `copywriting-frameworks`, `clean-code` |
 | **Estratégia, Preços & Bundles** | `business-strategist` | `pricing-strategy`, `brainstorming` |
 | **Segurança & Auditoria OWASP** | `security-auditor` | `vulnerability-scanner`, `red-team-tactics` |
 | **Testes Automatizados & QA** | `test-engineer` | `testing-patterns`, `tdd-workflow`, `webapp-testing` |

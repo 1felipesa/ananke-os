@@ -8,6 +8,7 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.
 ## [2.4.0] - 2026-10-19
 
 ### 🚀 Novas Funcionalidades (Added)
+
 * **HyperFrames Parametric Motion Engine (`/reel`):**
   * Motor de edição programática vertical (1080×1920) em 5 camadas:
     1. *O Take*: vídeo bruto de fala;
@@ -43,6 +44,7 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.
   * Adicionados contratos funcionais formais: `.specify/programmatic-video-editing.md`, `.specify/email-marketing-system.md` e `.specify/thought-leadership-system.md`.
 
 ### 🔄 Modificações & Aprimoramentos (Changed)
+
 * **3D Brain Map (`brain-map/brain-data.js`):**
   * Topologia neural WebGL atualizada para **38 Agentes Especialistas**, **62 Skills de Engenharia**, **24 Workflows de Comando** e **8 Macro-Núcleos**.
 * **Arquitetura & Taxonomia:**
@@ -55,6 +57,7 @@ O formato é baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.
 ## [2.0.0] - 2026-10-15
 
 ### 🚀 Lançamento Inicial (Initial Release)
+
 * **Spec-Driven Autonomy (SDD):**
   * Governança em 4 fases sequenciais (`SPECIFY` → `PLAN` → `TASKS` → `IMPLEMENT`).
   * Socratic Gate mandatório (Tier 0 - Interrompa e Pergunte).

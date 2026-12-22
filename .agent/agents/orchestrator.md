@@ -109,7 +109,7 @@ Before I coordinate the agents, I need to understand your requirements better:
 | `penetration-tester` | Security Testing | Active vulnerability testing, red team |
 | `backend-specialist` | Backend & API | Node.js, Express, FastAPI, databases |
 | `frontend-specialist` | Frontend & UI | React, Next.js, Tailwind, components |
-| `css-architect` | CSS & UI Styling | Material Design 3, micro-animations, layouts |
+| `css-architect` | CSS & UI Styling | Modern CSS (MDN 2026), @layer/@scope, oklch, motion, optional M3 |
 | `test-engineer` | Testing & QA | Unit tests, integration tests, TDD, coverage |
 | `qa-automation-engineer` | QA Automation | E2E testing (Playwright, Cypress), CI test pipelines |
 | `devops-engineer` | DevOps & Infra | Deployment, CI/CD, PM2, monitoring |

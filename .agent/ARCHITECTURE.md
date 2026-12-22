@@ -41,10 +41,10 @@ Specialist AI personas for different domains.
 | `data-analyst`           | EDA, SQL, Spreadsheets     | clean-code, data-analysis, sql-analytics, spreadsheet-wrangling, data-storytelling, python-patterns |
 | `document-analyst`       | PDF & Document Mining      | clean-code, pdf-document-processing, data-storytelling, python-patterns |
 | `frontend-specialist`    | Web UI/UX                  | frontend-design, nextjs-react-expert, tailwind-patterns |
-| `css-architect`          | Modern CSS, UI styling     | premium-css-patterns, frontend-design                    |
+| `css-architect`          | Modern CSS (MDN 2026), UI styling | premium-css-patterns, frontend-design                    |
 | `social-media-designer`  | Social media art & carousels| social-content-design, copywriting-frameworks, frontend-design |
 | `video-script-architect` | Video scripts (Reels & YT) | video-scriptwriting-frameworks, copywriting-frameworks, clean-code |
-| `motion-video-engineer`  | Programmatic video & motion| programmatic-video-editing, video-scriptwriting-frameworks, premium-css-patterns, clean-code |
+| `hyperframes-director`   | Faceless motion & video    | ananke-hyperframes-pipeline, copywriting-frameworks, clean-code |
 | `marketing-analyst`      | Social media, ads analytics| social-media-analytics, python-patterns, frontend-design  |
 | `meta-ads-specialist`    | Meta/Instagram Ads, ROAS   | social-media-analytics, copywriting-frameworks, clean-code |
 | `google-analytics-specialist` | GA4, Conversions, Tracking | mcp-builder, python-patterns, clean-code             |
@@ -87,7 +87,7 @@ Modular knowledge domains that agents can load on-demand. based on task context.
 | `web-design-guidelines` | Web UI audit - 100+ rules for accessibility, UX, performance (Vercel) |
 | `tailwind-patterns`     | Tailwind CSS v4 utilities                                             |
 | `frontend-design`       | UI/UX patterns, design systems                                        |
-| `premium-css-patterns`  | Modern CSS, M3, Glassmorphism                                         |
+| `premium-css-patterns`  | Modern CSS (MDN 2026 Baseline), oklch, @layer, Motion, M3 (optional) |
 
 ### Backend & API
 
@@ -176,7 +176,7 @@ Modular knowledge domains that agents can load on-demand. based on task context.
 | `copywriting-frameworks` | Frameworks de persuasão (AIDA, PAS), gatilhos mentais    |
 | `ux-writing`             | Diretrizes de escrita para interfaces claras             |
 | `video-scriptwriting-frameworks` | Roteirização audiovisual, ganchos e teleprompter |
-| `programmatic-video-editing` | Edição programática em 5 camadas (HyperFrames/Remotion), safe zones |
+| `ananke-hyperframes-pipeline` | Vídeos faceless (HyperFrames oficial), áudio Google AI Studio e legendas |
 | `email-marketing-strategy` | Funis de automação, segmentação e métricas de e-mail     |
 | `cold-email-outreach`    | Prospecção fria B2B, entregabilidade DNS e anti-spam     |
 | `email-template-design`  | Templates HTML tabulares (Outlook/Gmail) e inlining CSS  |
@@ -229,7 +229,7 @@ Slash command procedures. Invoke with `/command`.
 | `/preview`       | Preview changes          |
 | `/refactor`      | Clean code & tech debt   |
 | `/script`        | Video scripts (Reels/YT) |
-| `/reel`          | Programmatic 5-layer video editing (HyperFrames/Remotion) |
+| `/video`         | Faceless motion graphics & explainer videos (HyperFrames) |
 | `/sdd`           | Start Spec-Driven flow   |
 | `/sql`           | DuckDB SQL queries       |
 | `/status`        | Check project status     |
@@ -270,7 +270,7 @@ skill-name/
 | `pdf-document-processing` | 2     | PDF table & text extraction         |
 | `email-template-design`   | 2     | HTML tabular inlining & plaintext mirror |
 | `lead-scraping-enrichment`| 2     | Web contact extraction & CSV export |
-| `programmatic-video-editing`| 7   | Motor de primitivas (CSS/JS/HTML), safe zones & stills |
+| `ananke-hyperframes-pipeline`| 2  | Pipeline de áudio/legendas (Google AI Studio) & ponte `frame.md` |
 
 ---
 
@@ -345,7 +345,7 @@ For details, see [scripts/README.md](scripts/README.md)
 | UI/CSS       | `css-architect`          | premium-css-patterns, frontend-design |
 | Social Post  | `social-media-designer`  | social-content-design, copywriting-frameworks |
 | Video Script | `video-script-architect` | video-scriptwriting-frameworks, copywriting-frameworks |
-| Video Motion | `motion-video-engineer`  | programmatic-video-editing, video-scriptwriting-frameworks |
+| Video Motion | `hyperframes-director`   | ananke-hyperframes-pipeline, copywriting-frameworks |
 | API & MCP    | `integration-engineer`   | api-integration-patterns, mcp-builder |
 | Backend      | `backend-specialist`     | api-patterns, nodejs-best-practices   |
 | Analytics    | `marketing-analyst`      | social-media-analytics, python-patterns |

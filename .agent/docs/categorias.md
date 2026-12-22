@@ -90,10 +90,10 @@ Abaixo está o mapeamento detalhado das 24 categorias funcionais do sistema:
 * **Quando utilizar:** Construção de páginas React/Next.js, criação de dashboards web, componentes interativos, animações CSS, design systems e interfaces modernas.
 * **Agentes Especialistas:**
   * [`frontend-specialist.md`](../agents/frontend-specialist.md) - Construção completa de aplicações web em Next.js/React, eliminação de waterfalls, SSR/SSG e design premium.
-  * [`css-architect.md`](../agents/css-architect.md) - Especialista em CSS puro avançado, Material Design 3 (M3), microinterações, glassmorphism e temas.
+  * [`css-architect.md`](../agents/css-architect.md) - Especialista em CSS moderno (MDN 2026 Baseline), `@layer`/`@scope`, `oklch`/`light-dark`, animações em compositor e perfil opcional Material Design 3 (M3).
 * **Skills Associadas:**
   * [`frontend-design`](../skills/frontend-design/SKILL.md) - Princípios estéticos, hierarquia visual, tipografia e contraste.
-  * [`premium-css-patterns`](../skills/premium-css-patterns/SKILL.md) - Variáveis CSS, layout tokens, efeitos visuais refinados e transições fluidas.
+  * [`premium-css-patterns`](../skills/premium-css-patterns/SKILL.md) - Arquitetura CSS moderna (`@layer`, `@container`, `:has()`, `oklch()`, `@starting-style`, Scroll-Driven/Anchor Positioning e M3 opcional).
   * [`nextjs-react-expert`](../skills/nextjs-react-expert/SKILL.md) - Performance em React/Next.js baseada nas melhores práticas de engenharia da Vercel.
   * [`tailwind-patterns`](../skills/tailwind-patterns/SKILL.md) - Padrões para Tailwind CSS v4 e container queries.
   * [`web-design-guidelines`](../skills/web-design-guidelines/SKILL.md) - Auditoria de 100+ regras de UX, acessibilidade e padrões de interface.
@@ -356,18 +356,17 @@ Abaixo está o mapeamento detalhado das 24 categorias funcionais do sistema:
 
 ---
 
-### 22. Edição Programática de Vídeo, Motion Graphics e Automação Google Flow
-*Foco: Montagem e animação de vídeos verticais (1080×1920) em 5 camadas com física GSAP, safe zones para Instagram Reels/TikTok e integração headless com Google Flow.*
+### 22. Vídeos Faceless & Motion Graphics (HyperFrames Oficial)
+*Foco: Criação de animações curtas, vídeos explicativos e apresentações 100% faceless (9:16, 16:9, 1:1) calibradas com o repositório oficial `heygen-com/hyperframes`, áudio por cena via Google AI Studio e legendas sincronizadas.*
 
-* **Quando utilizar:** Renderização de vídeos programáticos baseados em HTML/CSS/GSAP (HyperFrames ou Remotion); sincronização de legendas cinéticas palavra por palavra; enquadramento de rosto em cards estilizados; geração de motion graphics paramétricos; geração autônoma de B-rolls via Google Flow (`flow.google.com`).
+* **Quando utilizar:** Animações curtas (<10s), vídeos explicativos narrados e decks/apresentações animadas em código declarativo com HyperFrames oficial; geração de narração por cena (Gemini API TTS com cache por hash), medição real via `ffprobe`, legendas SRT/JSON e validação obrigatória via `npx hyperframes check`.
 * **Agentes Especialistas:**
-  * [`motion-video-engineer.md`](../agents/motion-video-engineer.md) - Engenheiro de vídeo programático e diretor de motion graphics automatizado.
+  * [`hyperframes-director.md`](../agents/hyperframes-director.md) - Diretor de vídeos faceless e engenheiro de composições HyperFrames calibrado com a documentação oficial.
 * **Skills Associadas:**
-  * [`programmatic-video-editing`](../skills/programmatic-video-editing/SKILL.md) - Motor de primitivas visuais (`video-tokens.css`, `motion-curves.js`), templates de camadas, cálculo de safe zones e ponte Google Flow (`google_flow_bridge.py`).
-  * [`video-scriptwriting-frameworks`](../skills/video-scriptwriting-frameworks/SKILL.md) - Análise de ritmo de corte e marcações de pós-produção.
-  * [`premium-css-patterns`](../skills/premium-css-patterns/SKILL.md) - Efeitos de iluminação volumétrica, ambient bloom e bordas translúcidas.
-* **Workflows Relacionados:** `/reel`
-* **Etapa no SDD:** Fase 4 (Implementação & Renderização Visual) e Growth.
+  * [`ananke-hyperframes-pipeline`](../skills/ananke-hyperframes-pipeline/SKILL.md) - Ponte `brand-guidelines.md` → `frame.md`, pipeline Python de áudio/legendas (`audio_pipeline.py`) e delegação direta às skills oficiais `hyperframes*`.
+  * [`copywriting-frameworks`](../skills/copywriting-frameworks/SKILL.md) - Clareza narrativa, ganchos e ritmo de texto.
+* **Workflows Relacionados:** `/video`
+* **Etapa no SDD:** Fase 4 (Produção Multimídia & Motion Graphics) e Growth.
 
 ---
 
@@ -431,7 +430,7 @@ Use esta matriz para encontrar instantaneamente o par ideal de **Agente + Skill*
 | Criar gráficos interativos e relatórios | [`data-viz-architect`](../agents/data-viz-architect.md) | [`data-visualization-patterns`](../skills/data-visualization-patterns/SKILL.md) | `/analyze` |
 | Escrever textos persuasivos de vendas ou UX | [`copywriter-ux`](../agents/copywriter-ux.md) | [`copywriting-frameworks`](../skills/copywriting-frameworks/SKILL.md) | `/copy` |
 | Escrever roteiro para Reels, Shorts ou YouTube | [`video-script-architect`](../agents/video-script-architect.md) | [`video-scriptwriting-frameworks`](../skills/video-scriptwriting-frameworks/SKILL.md) | `/script` |
-| Editar vídeo programático em 5 camadas (Reels/Motion) | [`motion-video-engineer`](../agents/motion-video-engineer.md) | [`programmatic-video-editing`](../skills/programmatic-video-editing/SKILL.md) | `/reel` |
+| Criar vídeos faceless, explicativos e apresentações (HyperFrames) | [`hyperframes-director`](../agents/hyperframes-director.md) | [`ananke-hyperframes-pipeline`](../skills/ananke-hyperframes-pipeline/SKILL.md) | `/video` |
 | Campanhas de e-mail, cold outreach e leads B2B | [`email-marketing-specialist`](../agents/email-marketing-specialist.md) | [`email-marketing-strategy`](../skills/email-marketing-strategy/SKILL.md) | `/email` |
 | Artigos de blog e liderança de pensamento (NotebookLM) | [`blog-content-specialist`](../agents/blog-content-specialist.md) | [`thought-leadership-writing`](../skills/thought-leadership-writing/SKILL.md) | `/blog` |
 | Configurar Docker, CI/CD ou publicar aplicação | [`devops-engineer`](../agents/devops-engineer.md) | [`deployment-procedures`](../skills/deployment-procedures/SKILL.md) | `/deploy` |

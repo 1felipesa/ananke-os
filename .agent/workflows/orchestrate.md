@@ -92,7 +92,7 @@ Do you approve? (Y/N)
 | `project-planner` | Planning | Task breakdown, PLAN.md |
 | `explorer-agent` | Discovery | Codebase mapping |
 | `frontend-specialist` | UI/UX | React, Vue, CSS, HTML |
-| `css-architect` | UI/CSS | Material Design 3, Styling |
+| `css-architect` | UI/CSS | Modern CSS (MDN 2026), Styling & Optional M3 |
 | `backend-specialist` | Server | API, Node.js, Python |
 | `database-architect` | Data | SQL, NoSQL, Schema |
 | `security-auditor` | Security | Vulnerabilities, Auth |

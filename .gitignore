@@ -73,3 +73,7 @@ scratch/
 .ananke/
 *.log
 
+# Generated HyperFrames video projects
+videos/
+
+
