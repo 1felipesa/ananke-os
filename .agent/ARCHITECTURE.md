@@ -40,8 +40,8 @@ Specialist AI personas for different domains.
 | `integration-engineer`   | API connectors & MCP       | api-integration-patterns, api-patterns, mcp-builder, nodejs-best-practices, python-patterns, clean-code |
 | `data-analyst`           | EDA, SQL, Spreadsheets     | clean-code, data-analysis, sql-analytics, spreadsheet-wrangling, data-storytelling, python-patterns |
 | `document-analyst`       | PDF & Document Mining      | clean-code, pdf-document-processing, data-storytelling, python-patterns |
-| `frontend-specialist`    | Web UI/UX                  | frontend-design, nextjs-react-expert, tailwind-patterns |
-| `css-architect`          | Modern CSS (MDN 2026), UI styling | premium-css-patterns, frontend-design                    |
+| `frontend-specialist`    | Web UI/UX & Chrome Ext.    | frontend-design, nextjs-react-expert, tailwind-patterns, modern-web-guidance (plugin), chrome-extensions (plugin) |
+| `css-architect`          | Modern CSS (MDN 2026), UI styling | premium-css-patterns, frontend-design, modern-web-guidance (plugin) |
 | `social-media-designer`  | Social media art & carousels| social-content-design, copywriting-frameworks, frontend-design |
 | `video-script-architect` | Video scripts (Reels & YT) | video-scriptwriting-frameworks, copywriting-frameworks, clean-code |
 | `hyperframes-director`   | Faceless motion & video    | ananke-hyperframes-pipeline, copywriting-frameworks, clean-code |
@@ -60,7 +60,7 @@ Specialist AI personas for different domains.
 | `penetration-tester`     | Offensive security         | red-team-tactics                                         |
 | `test-engineer`          | Testing strategies         | testing-patterns, tdd-workflow, webapp-testing           |
 | `debugger`               | Root cause analysis        | systematic-debugging                                     |
-| `performance-optimizer`  | Speed, Web Vitals          | performance-profiling                                    |
+| `performance-optimizer`  | Speed, Web Vitals          | performance-profiling, modern-web-guidance (plugin)      |
 | `seo-specialist`         | Ranking, visibility        | seo-fundamentals, geo-fundamentals                       |
 | `social-listening-analyst` | Social listening, semantic | semantic-social-listening, clean-code, python-patterns, data-storytelling |
 | `documentation-writer`   | Manuals, docs              | documentation-templates                                  |
@@ -88,6 +88,8 @@ Modular knowledge domains that agents can load on-demand. based on task context.
 | `tailwind-patterns`     | Tailwind CSS v4 utilities                                             |
 | `frontend-design`       | UI/UX patterns, design systems                                        |
 | `premium-css-patterns`  | Modern CSS (MDN 2026 Baseline), oklch, @layer, Motion, M3 (optional) |
+| `modern-web-guidance` *(plugin global)* | Live web platform best-practices search/retrieve/legacy-scan (`GoogleChrome/modern-web-guidance`) |
+| `chrome-extensions` *(plugin global)* | Chrome Extensions Manifest V3 & Chrome Web Store publishing (`GoogleChrome/modern-web-guidance`) |
 
 ### Backend & API
 

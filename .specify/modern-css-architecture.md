@@ -4,7 +4,7 @@
 > **Agente Principal:** `css-architect`  
 > **Skill Primária:** `premium-css-patterns`  
 > **Metodologia:** Spec-Driven Development (SDD) com Sintaxe EARS  
-> **Referência Técnica:** MDN Web Docs CSS (2025/2026) & Web Platform Baseline  
+> **Referência Técnica:** MDN Web Docs CSS (2025/2026), Web Platform Baseline & [`GoogleChrome/modern-web-guidance`](https://github.com/GoogleChrome/modern-web-guidance) (plugin global instalado)  
 > **Status:** Fase 1 - SPECIFY
 
 ---
@@ -31,6 +31,7 @@ Esta especificação define a atualização de espectro amplo do ecossistema CSS
 * **EVT-CSS-01 (Transições de Entrada/Saída e Modais):** QUANDO elementos forem inseridos, removidos ou alternarem entre `display: none` e visível (como `<dialog>`, `popover` ou menus), o sistema DEVE utilizar `@starting-style` e `transition-behavior: allow-discrete` (e `interpolate-size: allow-keywords` para alturas intrínsecas).
 * **EVT-CSS-02 (Progressive Enhancement para Recursos 2025/2026):** QUANDO aplicar recursos **Baseline Newly Available** ou avançados — como **CSS Anchor Positioning** (`anchor-name`, `position-anchor`, `position-area`, `@position-try`), **Scroll-Driven Animations** (`animation-timeline: scroll()` / `view()`, `animation-range`) ou **View Transitions API** (`@view-transition`, `view-transition-name`) — o sistema DEVE encapsular ou prover fallback seguro via `@supports (...)`.
 * **EVT-CSS-03 (Sincronização do Brain Map):** QUANDO descrições ou relações de agentes/skills de CSS forem alteradas, o sistema DEVE atualizar imediatamente `brain-map/brain-data.js` e a documentação em `.agent/`.
+* **EVT-CSS-04 (Consulta Viva via `modern-web-guidance`):** QUANDO implementar ou refatorar componentes HTML/CSS/DOM modernos (dialogs, popovers, forms, tabelas, view transitions, scroll-driven animations, CWV ou acessibilidade), o agente DEVE consultar a skill/CLI oficial `modern-web-guidance` (`search`, `retrieve` e `legacy-scan`) para obter padrões atuais e fallbacks cross-browser antes de codificar.
 
 ### 2.3 Requisitos Baseados em Estado (State-Driven)
 

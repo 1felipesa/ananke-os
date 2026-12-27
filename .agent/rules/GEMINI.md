@@ -42,8 +42,9 @@ trigger: always_on
 | **Especificação & Contratos EARS** | `sdd-specialist` | `spec-driven-development`, `clean-code` |
 | **Orquestração Multidomínio** | `orchestrator` | `parallel-agents`, `behavioral-modes` |
 | **Descoberta & Planejamento** | `project-planner` | `brainstorming`, `plan-writing`, `architecture` |
-| **Web UI & Frontend Moderno** | `frontend-specialist` | `frontend-design`, `nextjs-react-expert`, `tailwind-patterns` |
-| **CSS Moderno (MDN 2026) & Design Systems** | `css-architect` | `premium-css-patterns`, `frontend-design` |
+| **Web UI & Frontend Moderno** | `frontend-specialist` | `frontend-design`, `nextjs-react-expert`, `tailwind-patterns`, `modern-web-guidance` *(plugin global)* |
+| **CSS Moderno (MDN 2026) & Design Systems** | `css-architect` | `premium-css-patterns`, `frontend-design`, `modern-web-guidance` *(plugin global)* |
+| **Extensões Chrome (Manifest V3)** | `frontend-specialist` | `chrome-extensions` *(plugin global `modern-web-guidance-plugin`)*, `clean-code` |
 | **Mobile Nativo / Cross-Platform** | `mobile-developer` | `mobile-design` *(🔴 Proibido usar frontend-specialist para mobile)* |
 | **Backend, APIs & Lógica de Servidor** | `backend-specialist` | `api-patterns`, `database-design`, `nodejs-best-practices` |
 | **Integração de APIs & Servidores MCP** | `integration-engineer` | `api-integration-patterns`, `mcp-builder` |

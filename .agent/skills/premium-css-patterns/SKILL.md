@@ -9,6 +9,11 @@ priority: HIGH
 # Modern CSS Architecture & Premium Patterns (MDN 2026)
 
 > **CORE SKILL** — Build resilient, accessible, high-craft UIs using modern Web Platform Baseline CSS, with Material Design 3 (M3) available as an optional profile.
+>
+> **Live Source of Truth (`modern-web-guidance`):** Always pair this checklist with the installed official plugin `modern-web-guidance` (`https://github.com/GoogleChrome/modern-web-guidance`) before writing UI/CSS code:
+> - `npx -y modern-web-guidance@latest search "<query>"` (2–5 words, framework-agnostic)
+> - `npx -y modern-web-guidance@latest retrieve "<id>"`
+> - `npx -y modern-web-guidance@latest legacy-scan .` (detect obsolete web patterns)
 
 ---
 

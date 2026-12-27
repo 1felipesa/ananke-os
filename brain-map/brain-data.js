@@ -186,14 +186,14 @@ const KIT_BRAIN_DATA = {
       type: "agent",
       name: "frontend-specialist",
       category: "core-frontend",
-      description: "Aplicações web modernas em Next.js/React, eliminação de waterfalls e ergonomia visual."
+      description: "Aplicações web modernas (Next.js/React), extensões Chrome MV3 e padrões vivos via modern-web-guidance."
     },
     {
       id: "agent-css-architect",
       type: "agent",
       name: "css-architect",
       category: "core-frontend",
-      description: "CSS moderno (MDN 2026 Baseline), @layer/@scope, oklch/light-dark, animações em compositor e M3 opcional."
+      description: "CSS moderno (MDN 2026 Baseline + modern-web-guidance), @layer/@scope, oklch/light-dark, compositor e M3 opcional."
     },
     {
       id: "agent-mobile-developer",
@@ -347,14 +347,14 @@ const KIT_BRAIN_DATA = {
       type: "agent",
       name: "performance-optimizer",
       category: "core-qa",
-      description: "Eliminação de gargalos de processamento, auditoria de Core Web Vitals e renderização."
+      description: "Eliminação de gargalos, Core Web Vitals, renderização e modern-web-guidance (search/legacy-scan)."
     },
     {
       id: "agent-code-archaeologist",
       type: "agent",
       name: "code-archaeologist",
       category: "core-qa",
-      description: "Refatoração cirúrgica de código legado, redução de dívida técnica e padrões SOLID."
+      description: "Refatoração cirúrgica de legado, legacy-scan via modern-web-guidance e padrões SOLID."
     },
     {
       id: "agent-devops-engineer",
